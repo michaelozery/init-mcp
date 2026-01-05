@@ -1,0 +1,35 @@
+{
+  "name": "init-mcp",
+  "version": "0.1.0",
+  "description": "Initialize MCP (Model Context Protocol) config for Claude Code, Cursor, and Windsurf",
+  "bin": {
+    "init-mcp": "./bin/index.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "windsurf",
+    "ai",
+    "config",
+    "cli",
+    "init"
+  ],
+  "author": "Michael Ozery",
+  "license": "MIT",
+  "homepage": "https://github.com/michaelozery/init-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/michaelozery/init-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/michaelozery/init-mcp/issues"
+  }
+}
